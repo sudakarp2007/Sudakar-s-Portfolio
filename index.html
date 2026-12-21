@@ -54,10 +54,12 @@
 
                 <li><a href="#education" class="nav-link">Education</a></li>
 
+                <li><a href="#certificates" class="nav-link">Certificates</a></li>
+
                 <li><a href="#contact" class="nav-link">Contact</a></li>
 
                 <li>
-                    <a href="assets/resume.pdf" class="nav-resume"
+                    <a href="Sudakar_Professional_ATS_Resume.pdf" class="nav-resume"
                         download>
                         Download CV <i class="fa-solid fa-download"></i>
                     </a>
@@ -94,7 +96,7 @@
                     </p>
 
                     <h1>
-                        Sudakar<span class="gradient-text"> P</span>
+                        Sudakar<span class="gradient-text"> P </span>
                     </h1>
 
                     <h2>
@@ -148,7 +150,7 @@
 
                         </a>
 
-                        <a href="https://mail.google.com/mail/u/0/#inbox"
+                        <a href="mailto:psudakarpsudakar@gmail.com"
                             aria-label="Email">
 
                             <i class="fa-solid fa-envelope"></i>
@@ -473,12 +475,37 @@
                 </div>
 
 
-                <div class="projects-container">
+                <div class="project-selector" role="tablist" aria-label="Select a project">
+
+                    <button type="button"
+                        class="project-tab-btn active"
+                        role="tab"
+                        aria-selected="true"
+                        aria-controls="project-1"
+                        data-project-target="project-1">
+                        <span class="project-tab-num">01</span>
+                        Warranty Tracker
+                    </button>
+
+                    <button type="button"
+                        class="project-tab-btn"
+                        role="tab"
+                        aria-selected="false"
+                        aria-controls="project-2"
+                        data-project-target="project-2">
+                        <span class="project-tab-num">02</span>
+                        MERN Notes &amp; Task Manager
+                    </button>
+
+                </div>
+
+
+                <div class="projects-container project-single-view">
 
 
                     <!-- PROJECT 1 -->
 
-                    <article class="project-card">
+                    <article class="project-card active" id="project-1" role="tabpanel">
 
                         <div class="project-image">
 
@@ -541,7 +568,7 @@
                             </div>
 
 
-                            <a href="https://github.com/sudakarp2007"
+                            <a href="https://github.com/sudakarp2007/warranty_tracker"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 class="project-link">
@@ -558,7 +585,7 @@
 
                     <!-- PROJECT 2 -->
 
-                    <article class="project-card">
+                    <article class="project-card" id="project-2" role="tabpanel" hidden>
 
                         <div class="project-image">
 
@@ -622,7 +649,7 @@
                             </div>
 
 
-                            <a href="https://github.com/sudakarp2007"
+                            <a href="https://github.com/sudakarp2007/Notes_And_Task_Manager"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 class="project-link">
@@ -698,6 +725,251 @@
                         </span>
 
                     </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CERTIFICATES SECTION ================= -->
+
+        <section class="certificates section" id="certificates">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-label">VERIFIED CREDENTIALS</p>
+
+                    <h2>
+                        My <span class="gradient-text">Certificates</span>
+                    </h2>
+
+                    <p>
+                        Courses, workshops, and hackathons I have completed to sharpen my technical skills.
+                    </p>
+
+                </div>
+
+
+                <div class="certificates-grid">
+
+                    <!-- CERTIFICATE 1 -->
+                    <article class="certificate-card"
+                        tabindex="0"
+                        role="button"
+                        aria-label="View Python Certification Course certificate"
+                        data-cert-title="Python Certification Course"
+                        data-cert-issuer="Programming Hub"
+                        data-cert-date="April 7, 2025"
+                        data-cert-pdf="assets/certificates/Sudakar%20P_Python.pdf">
+
+                        <div class="certificate-preview">
+                            <img src="assets/certificates/previews/python-programming-hub.png"
+                                alt="Python Certification Course certificate from Programming Hub"
+                                loading="lazy">
+                            <span class="certificate-badge">01</span>
+                            <div class="certificate-overlay">
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> Preview PDF</span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-body">
+                            <span class="certificate-issuer">Programming Hub</span>
+                            <h3>Python Certification Course</h3>
+                            <p class="certificate-date">
+                                <i class="fa-regular fa-calendar"></i>
+                                Issued: April 7, 2025
+                            </p>
+                            <button type="button" class="certificate-view-btn">
+                                View Certificate
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CERTIFICATE 2 -->
+                    <article class="certificate-card"
+                        tabindex="0"
+                        role="button"
+                        aria-label="View Python Using AI Workshop certificate"
+                        data-cert-title="Python Using AI Workshop"
+                        data-cert-issuer="AI for Techies"
+                        data-cert-date="September 21, 2025"
+                        data-cert-pdf="assets/certificates/Certificate%20(1).pdf">
+
+                        <div class="certificate-preview">
+                            <img src="assets/certificates/previews/python-ai-workshop.png"
+                                alt="Python Using AI Workshop certificate from AI for Techies"
+                                loading="lazy">
+                            <span class="certificate-badge">02</span>
+                            <div class="certificate-overlay">
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> Preview PDF</span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-body">
+                            <span class="certificate-issuer">AI for Techies</span>
+                            <h3>Python Using AI Workshop</h3>
+                            <p class="certificate-date">
+                                <i class="fa-regular fa-calendar"></i>
+                                Issued: September 21, 2025
+                            </p>
+                            <button type="button" class="certificate-view-btn">
+                                View Certificate
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CERTIFICATE 3 -->
+                    <article class="certificate-card"
+                        tabindex="0"
+                        role="button"
+                        aria-label="View Python Using AI 30-Day Program certificate"
+                        data-cert-title="Python Using AI 30-Day Program"
+                        data-cert-issuer="AI for Techies"
+                        data-cert-date="December 19, 2025"
+                        data-cert-pdf="assets/certificates/Certificate%20(2).pdf">
+
+                        <div class="certificate-preview">
+                            <img src="assets/certificates/previews/python-ai-30day.png"
+                                alt="Python Using AI 30-Day Program certificate from AI for Techies"
+                                loading="lazy">
+                            <span class="certificate-badge">03</span>
+                            <div class="certificate-overlay">
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> Preview PDF</span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-body">
+                            <span class="certificate-issuer">AI for Techies</span>
+                            <h3>Python Using AI 30-Day Program</h3>
+                            <p class="certificate-date">
+                                <i class="fa-regular fa-calendar"></i>
+                                Issued: December 19, 2025
+                            </p>
+                            <button type="button" class="certificate-view-btn">
+                                View Certificate
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CERTIFICATE 4 -->
+                    <article class="certificate-card"
+                        tabindex="0"
+                        role="button"
+                        aria-label="View Generative AI Workshop certificate"
+                        data-cert-title="Generative AI Workshop"
+                        data-cert-issuer="Uptor / LMES"
+                        data-cert-date="September 28, 2025"
+                        data-cert-pdf="assets/certificates/Certificate_7RlDEMZ.pdf">
+
+                        <div class="certificate-preview">
+                            <img src="assets/certificates/previews/generative-ai-workshop.png"
+                                alt="Generative AI Workshop certificate from Uptor and LMES"
+                                loading="lazy">
+                            <span class="certificate-badge">04</span>
+                            <div class="certificate-overlay">
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> Preview PDF</span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-body">
+                            <span class="certificate-issuer">Uptor / LMES</span>
+                            <h3>Generative AI Workshop</h3>
+                            <p class="certificate-date">
+                                <i class="fa-regular fa-calendar"></i>
+                                Issued: September 28, 2025
+                            </p>
+                            <button type="button" class="certificate-view-btn">
+                                View Certificate
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CERTIFICATE 5 -->
+                    <article class="certificate-card"
+                        tabindex="0"
+                        role="button"
+                        aria-label="View UI/UX Webinar certificate"
+                        data-cert-title="UI/UX Webinar"
+                        data-cert-issuer="Brand Monk Academy"
+                        data-cert-date="December 22, 2025"
+                        data-cert-pdf="assets/certificates/Sudakar_P_Certificate.pdf">
+
+                        <div class="certificate-preview">
+                            <img src="assets/certificates/previews/uiux-webinar.png"
+                                alt="UI/UX Webinar certificate from Brand Monk Academy"
+                                loading="lazy">
+                            <span class="certificate-badge">05</span>
+                            <div class="certificate-overlay">
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> Preview PDF</span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-body">
+                            <span class="certificate-issuer">Brand Monk Academy</span>
+                            <h3>UI/UX Webinar</h3>
+                            <p class="certificate-date">
+                                <i class="fa-regular fa-calendar"></i>
+                                Issued: December 22, 2025
+                            </p>
+                            <button type="button" class="certificate-view-btn">
+                                View Certificate
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+
+                    </article>
+
+
+                    <!-- CERTIFICATE 6 -->
+                    <article class="certificate-card"
+                        tabindex="0"
+                        role="button"
+                        aria-label="View ThinQnique'26 Internal Hackathon certificate"
+                        data-cert-title="ThinQnique'26 Internal Hackathon"
+                        data-cert-issuer="Jerusalem College of Engineering / Computer Society of India"
+                        data-cert-date="August 31, 2026"
+                        data-cert-pdf="assets/certificates/Sudakar%20P_Certificate%20(1).pdf">
+
+                        <div class="certificate-preview">
+                            <img src="assets/certificates/previews/thinqnique-hackathon.png"
+                                alt="ThinQnique'26 Internal Hackathon certificate from Jerusalem College of Engineering and CSI"
+                                loading="lazy">
+                            <span class="certificate-badge">06</span>
+                            <div class="certificate-overlay">
+                                <span><i class="fa-solid fa-magnifying-glass-plus"></i> Preview PDF</span>
+                            </div>
+                        </div>
+
+                        <div class="certificate-body">
+                            <span class="certificate-issuer">Jerusalem College of Engineering / CSI</span>
+                            <h3>ThinQnique'26 Internal Hackathon</h3>
+                            <p class="certificate-date">
+                                <i class="fa-regular fa-calendar"></i>
+                                Issued: August 31, 2026
+                            </p>
+                            <button type="button" class="certificate-view-btn">
+                                View Certificate
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </button>
+                        </div>
+
+                    </article>
 
                 </div>
 
@@ -837,7 +1109,7 @@
                             <div>
                                 <span>Email</span>
 
-                                <a href="https://mail.google.com/mail/u/0/#inbox">
+                                <a href="mailto:psudakarpsudakar@gmail.com">
                                     Contact on Email
                                 </a>
                             </div>
@@ -1027,7 +1299,7 @@
 
                     </a>
 
-                    <a href="https://mail.google.com/mail/u/0/#inbox"
+                    <a href="mailto:psudakarpsudakar@gmail.com"
                         aria-label="Email">
 
                         <i class="fa-solid fa-envelope"></i>
@@ -1058,6 +1330,94 @@
 
     </footer>
 
+
+    <!-- ================= CERTIFICATE PREVIEW MODAL ================= -->
+
+    <div class="cert-modal"
+        id="cert-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cert-modal-title"
+        aria-hidden="true">
+
+        <div class="cert-modal-backdrop" id="cert-modal-backdrop"></div>
+
+        <div class="cert-modal-dialog">
+
+            <div class="cert-modal-header">
+
+                <div class="cert-modal-info">
+                    <span class="cert-modal-issuer" id="cert-modal-issuer"></span>
+                    <h3 id="cert-modal-title">Certificate Preview</h3>
+                    <span class="cert-modal-date" id="cert-modal-date"></span>
+                </div>
+
+                <div class="cert-modal-actions">
+
+                    <div class="cert-zoom-controls" aria-label="Zoom controls">
+                        <button type="button"
+                            class="cert-zoom-btn"
+                            id="cert-zoom-out"
+                            aria-label="Zoom out"
+                            title="Zoom Out">
+                            <i class="fa-solid fa-magnifying-glass-minus"></i>
+                        </button>
+
+                        <span class="cert-zoom-level" id="cert-zoom-level">100%</span>
+
+                        <button type="button"
+                            class="cert-zoom-btn"
+                            id="cert-zoom-in"
+                            aria-label="Zoom in"
+                            title="Zoom In">
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+                        </button>
+
+                        <button type="button"
+                            class="cert-zoom-btn cert-zoom-reset"
+                            id="cert-zoom-reset"
+                            aria-label="Reset zoom"
+                            title="Reset Zoom">
+                            Reset
+                        </button>
+                    </div>
+
+                    <a href="#"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="cert-open-tab"
+                        id="cert-open-tab"
+                        title="Open original PDF in new tab">
+                        Open PDF <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <button type="button"
+                        class="cert-modal-close"
+                        id="cert-modal-close"
+                        aria-label="Close certificate preview"
+                        title="Close (Esc)">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="cert-modal-body" id="cert-modal-body">
+                <div class="cert-modal-stage" id="cert-modal-stage">
+                    <iframe id="cert-modal-frame"
+                        title="Original Certificate Document"
+                        src=""></iframe>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
     <!-- JavaScript File -->
     <script src="script.js"></script>
