@@ -104,9 +104,9 @@ window.addEventListener("scroll", () => {
 
 // 4. CONTACT FORM (EmailJS)
 const EMAILJS_CONFIG = {
-    publicKey: "YOUR_EMAILJS_PUBLIC_KEY",
-    serviceId: "YOUR_EMAILJS_SERVICE_ID",
-    templateId: "YOUR_EMAILJS_TEMPLATE_ID"
+    publicKey: "AW7v8TuHY1XxdvfQe",
+    serviceId: "service_b2vil8q",
+    templateId: "template_q1y5m25"
 };
 
 const contactForm = document.getElementById("contact-form");
